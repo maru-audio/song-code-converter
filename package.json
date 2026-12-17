@@ -1,0 +1,35 @@
+{
+  "name": "songcode",
+  "version": "0.0.1",
+  "description": "Convert a static subset of TidalCycles and Strudel songs into Song Program source.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maru-audio/song-code-converter.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": {
+    "name": "Maru Audio",
+    "url": "https://maru.audio"
+  },
+  "sideEffects": false,
+  "exports": {
+    "./convert": {
+      "types": "./dist/convert.d.ts",
+      "import": "./dist/convert.js"
+    }
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/syntax.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
